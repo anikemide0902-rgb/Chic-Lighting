@@ -3,8 +3,8 @@ import './App.css'
 import { useEffect } from "react";
 import { Route, Routes } from "react-router-dom";
 import AOS from 'aos';
-import NavComponent from './Components/NavComponent';
-import FooterComponent from './Components/FooterComponent';
+import NavComponent from './components/NavComponent';
+import FooterComponent from './components/FooterComponent';
 import ProductCatalog from './pages/ProductCatalog';
 import AboutPage from './pages/AboutPage';
 import GalleryPage from './pages/GalleryPage';
