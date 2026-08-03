@@ -5,14 +5,14 @@ import { Route, Routes } from "react-router-dom";
 import AOS from 'aos';
 import NavComponent from './Components/NavComponent';
 import FooterComponent from './Components/FooterComponent';
-import ProductCatalog from './Pages/ProductCatalog';
-import AboutPage from './Pages/AboutPage';
-import GalleryPage from './Pages/GalleryPage';
-import ContactPage from './Pages/ContactPage';
+import ProductCatalog from './pages/ProductCatalog';
+import AboutPage from './pages/AboutPage';
+import GalleryPage from './pages/GalleryPage';
+import ContactPage from './pages/ContactPage';
 import ErrorPage from './pages/ErrorPage';
 import Offers from './pages/Offers'
 import "aos/dist/aos.css";
-import HomePage from './Pages/HomePage';
+import HomePage from './pages/HomePage';
 
 AOS.init({
   duration: 900,
