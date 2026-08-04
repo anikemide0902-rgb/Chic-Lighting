@@ -1,6 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import './App.css'
-import { useEffect } from "react";
 import { Route, Routes } from "react-router-dom";
 import AOS from 'aos';
 import NavComponent from './components/NavComponent';
@@ -22,25 +21,79 @@ AOS.init({
 });
 
 function App() {
-  const [count, setCount] = useState(0);
-  const [cartCount, setCartCount] = useState(0);
+  const [cartItems, setCartItems] = useState(() => {
+    if (typeof window === 'undefined') return [];
+
+    try {
+      return JSON.parse(localStorage.getItem('cartItems')) || [];
+    } catch {
+      return [];
+    }
+  });
+
+  const addToCart = (product) => {
+    setCartItems((prev) => {
+      const existingItem = prev.find((item) => item.id === product.id);
+      const updatedItems = existingItem
+        ? prev.map((item) =>
+            item.id === product.id ? { ...item, quantity: item.quantity + 1 } : item
+          )
+        : [...prev, { ...product, quantity: 1 }];
+
+      localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+      return updatedItems;
+    });
+  };
+
+  const updateCartItem = (id, delta) => {
+    setCartItems((prev) => {
+      const updatedItems = prev
+        .map((item) =>
+          item.id === id ? { ...item, quantity: Math.max(0, item.quantity + delta) } : item
+        )
+        .filter((item) => item.quantity > 0);
+
+      localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+      return updatedItems;
+    });
+  };
+
+  const removeFromCart = (id) => {
+    setCartItems((prev) => {
+      const updatedItems = prev.filter((item) => item.id !== id);
+      localStorage.setItem('cartItems', JSON.stringify(updatedItems));
+      return updatedItems;
+    });
+  };
+
+  const clearCart = () => {
+    localStorage.removeItem('cartItems');
+    setCartItems([]);
+  };
+
+  const cartCount = cartItems.reduce((total, item) => total + item.quantity, 0);
 
   return (
     <>
-    <NavComponent cartCount={cartCount} />
+      <NavComponent
+        cartCount={cartCount}
+        cartItems={cartItems}
+        onUpdateCartItem={updateCartItem}
+        onRemoveFromCart={removeFromCart}
+        onClearCart={clearCart}
+      />
 
-    <Routes>
+      <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/catalog" element={<ProductCatalog setCartCount={setCartCount}/>} />
-        <Route path="/about" element={<AboutPage />} /> 
-        <Route path="/gallery" element={<GalleryPage />} /> 
+        <Route path="/catalog" element={<ProductCatalog onAddToCart={addToCart} />} />
+        <Route path="/about" element={<AboutPage />} />
+        <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/contact" element={<ContactPage />} />
-        <Route path="/*" element={<ErrorPage/>}/>
-        <Route path="/offers" element={<Offers/>}/>
-    </Routes>
+        <Route path="/*" element={<ErrorPage />} />
+        <Route path="/offers" element={<Offers />} />
+      </Routes>
 
-    <FooterComponent />
-      
+      <FooterComponent />
     </>
   )
 }
