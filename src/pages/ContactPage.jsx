@@ -344,78 +344,78 @@ const ContactPage = () => {
                 {/* Sitemap */}
                 <div className="sitemap-container">
 
-                   <div className="sitemap-container">
-                    <h2 className="sitemap-main-title">Sitemap</h2>
+                    <div className="sitemap-container">
+                        <h2 className="sitemap-main-title">Sitemap</h2>
 
-                    <div className="sitemap-grid">
-                        {/* Products Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">PRODUCTS</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/products/ceiling">Ceiling Lights</a></li>
-                                <li><a href="/products/wall">Wall Lights</a></li>
-                                <li><a href="/products/lamps">Lamps</a></li>
-                                <li><a href="/products/led-strips">LED Strips</a></li>
-                                <li><a href="/products/outdoor">Outdoor</a></li>
-                            </ul>
+                        <div className="sitemap-grid">
+                            {/* Products Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">PRODUCTS</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/products/ceiling">Ceiling Lights</a></li>
+                                    <li><a href="/products/wall">Wall Lights</a></li>
+                                    <li><a href="/products/lamps">Lamps</a></li>
+                                    <li><a href="/products/led-strips">LED Strips</a></li>
+                                    <li><a href="/products/outdoor">Outdoor</a></li>
+                                </ul>
+                            </div>
+
+                            {/* Company Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">COMPANY</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/about/story">Our Story</a></li>
+                                    <li><a href="/about/team">Design Team</a></li>
+                                    <li><a href="/about/careers">Careers</a></li>
+                                    <li><a href="/about/press">Press</a></li>
+                                </ul>
+                            </div>
+
+                            {/* Resources Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">RESOURCES</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/resources/guides">Installation Guides</a></li>
+                                    <li><a href="/resources/warranty">Warranty Info</a></li>
+                                    <li><a href="/resources/safety">Safety Specs</a></li>
+                                </ul>
+                            </div>
+
+                            {/* Education Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">EDUCATION</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/education/blog">Lighting Blog</a></li>
+                                    <li><a href="/education/calculator">Lumen Calculator</a></li>
+                                    <li><a href="/education/color-theory">Color Theory</a></li>
+                                </ul>
+                            </div>
+
+                            {/* Support Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">SUPPORT</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/support/contact">Contact Us</a></li>
+                                    <li><a href="/support/shipping">Shipping</a></li>
+                                    <li><a href="/support/returns">Returns</a></li>
+                                </ul>
+                            </div>
+
+                            {/* Legal Column */}
+                            <div className="sitemap-column">
+                                <h3 className="sitemap-heading">LEGAL</h3>
+                                <ul className="sitemap-list">
+                                    <li><a href="/legal/privacy">Privacy Policy</a></li>
+                                    <li><a href="/legal/terms">Terms of Service</a></li>
+                                    <li><a href="/legal/accessibility">Accessibility</a></li>
+                                </ul>
+                            </div>
                         </div>
 
-                        {/* Company Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">COMPANY</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/about/story">Our Story</a></li>
-                                <li><a href="/about/team">Design Team</a></li>
-                                <li><a href="/about/careers">Careers</a></li>
-                                <li><a href="/about/press">Press</a></li>
-                            </ul>
-                        </div>
 
-                        {/* Resources Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">RESOURCES</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/resources/guides">Installation Guides</a></li>
-                                <li><a href="/resources/warranty">Warranty Info</a></li>
-                                <li><a href="/resources/safety">Safety Specs</a></li>
-                            </ul>
-                        </div>
-
-                        {/* Education Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">EDUCATION</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/education/blog">Lighting Blog</a></li>
-                                <li><a href="/education/calculator">Lumen Calculator</a></li>
-                                <li><a href="/education/color-theory">Color Theory</a></li>
-                            </ul>
-                        </div>
-
-                        {/* Support Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">SUPPORT</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/support/contact">Contact Us</a></li>
-                                <li><a href="/support/shipping">Shipping</a></li>
-                                <li><a href="/support/returns">Returns</a></li>
-                            </ul>
-                        </div>
-
-                        {/* Legal Column */}
-                        <div className="sitemap-column">
-                            <h3 className="sitemap-heading">LEGAL</h3>
-                            <ul className="sitemap-list">
-                                <li><a href="/legal/privacy">Privacy Policy</a></li>
-                                <li><a href="/legal/terms">Terms of Service</a></li>
-                                <li><a href="/legal/accessibility">Accessibility</a></li>
-                            </ul>
-                        </div>
                     </div>
-        
-                    
-                </div>
 
-                   
+
                 </div>
 
             </div>
