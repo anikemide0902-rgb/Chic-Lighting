@@ -234,7 +234,7 @@ function Cart({ cartItems = [], onUpdateCartItem, onRemoveFromCart, onClearCart,
 
             <label>
               Delivery address
-              <textarea name="address" value={formData.address} onChange={handleChange} placeholder="12 Grand Avenue, Miami" required />
+              <textarea name="address" value={formData.address} onChange={handleChange} placeholder="5 Oluyole Street, Jericho, Ibadan, Oyo State, Nigeria" required />
             </label>
 
             <label>

@@ -20,7 +20,7 @@ function AboutPage() {
         />
 
         <div className="hero-overlay" data-aos="fade-up">
-          <h1>Since 1971</h1>
+          <h1 className="text-4xl italic font-bold">Since 2026</h1>
           <p>
             Crafting environments where light meets architectural precision
           </p>
@@ -34,7 +34,7 @@ function AboutPage() {
           <h2>A Legacy of Radiance</h2>
 
           <p>
-            Founded in 1971 by master artisan Elias Vance, Chic Lighting &
+            Founded in 2026 by Aisha, Oba, Habeeb and Mr. Isaiah Chic Lighting &
             Design began as a small workshop dedicated to restoring antique
             lanterns in the heart of the design district.
           </p>
@@ -84,7 +84,7 @@ function AboutPage() {
 
             <p>
               Our team consists of certified lighting designers, electrical
-              engineers and interior curators with a combined experience of
+              engineers and interior curators combined with patners experienced for
               over 120 years.
             </p>
           </div>

@@ -54,12 +54,12 @@ html {
 
 
 .contact .hours-card {
-  background-color: var(--bg-light);
+  /* background-color: var(--bg-light); */
 }
 .contact .studio-card {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
-  border: 1px solid #d8dadf;
-  background-color: #cecfd4b9;
+  /* border: 1px solid #d8dadf;
+  background-color: #cecfd4b9; */
 }
 .contact .card-title {
   font-size: 22px;
@@ -76,7 +76,7 @@ html {
     font-weight: bold
 }
 .contact .info-card-hours-card{
-    background-color: #8d8b87a6;
+  background-color: transparent;
 }
 .contact .day{
     font-size: 20px;

@@ -47,10 +47,6 @@ const NavComponent = ({
             <img src={logo} alt="Chic Lighting" />
           </div>
 
-          <button className="nav-count">
-            <IoEyeOutline />
-            <span>Live: {liveCount.toLocaleString()}</span>
-          </button>
         </div>
 
         <div className="nav-links">
@@ -100,9 +96,10 @@ const NavComponent = ({
             <span>{cartCount}</span>
           </div>
 
-          <div className="nav-icon profile-icon">
-            <IoPersonCircleOutline />
-          </div>
+          <button className="nav-count">
+            <IoEyeOutline />
+            <span>Live: {liveCount.toLocaleString()}</span>
+          </button>
         </div>
       </div>
 

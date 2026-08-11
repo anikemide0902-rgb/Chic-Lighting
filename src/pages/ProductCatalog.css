@@ -244,6 +244,22 @@
   background: #F6BE39;
 }
 
+.noProducts {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.noProducts h2 {
+  color: #1b2545;
+  margin-bottom: 10px;
+}
+
+.noProducts p {
+  color: #666;
+  margin: 5px 0;
+}
+
 /* RESPONSIVE */
 
 @media (max-width: 1200px) {

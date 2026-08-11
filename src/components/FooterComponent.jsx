@@ -3,12 +3,45 @@ import { Link } from "react-router-dom";
 import "./FooterComponent.css";
 import { HashLink } from 'react-router-hash-link';
 import { FaClock, FaMapMarkerAlt, FaCalendarAlt } from "react-icons/fa";
+import { useState, useEffect } from "react";
 
 function FooterComponent() {
+
+  const [time, setTime] = useState("");
+  const [date, setDate] = useState("");
+
+  useEffect(() => {
+  const updateDateTime = () => {
+    const now = new Date();
+
+    setTime(
+      now.toLocaleTimeString("en-US", {
+        hour: "numeric",
+        minute: "2-digit",
+        second: "2-digit",
+      })
+    );
+
+    setDate(
+      now.toLocaleDateString("en-US", {
+        month: "long",
+        day: "numeric",
+        year: "numeric",
+      })
+    );
+  };
+
+  updateDateTime();
+
+  const interval = setInterval(updateDateTime, 1000);
+
+  return () => clearInterval(interval);
+}, []);
+
   return (
    <div>
      <footer className="footer">
-      <div className="footer-container">
+        <div className="footer-container">
 
         <div className="footer-column">
           <h2 className="footer-logo">Chic Lighting & Design</h2>
@@ -34,39 +67,39 @@ function FooterComponent() {
           <h4>CONTACT US</h4>
 
           <div className="contact-info">
-            <p>Studio: 124 Design Way, Suite 400</p>
-            <p>Architectural Line: (555) 012-3456</p>
-            <p>Email: design@chiclighting.com</p>
+            <p>Studio: 5 Oluyole Street, Jericho, Ibadan, Oyo State, Nigeria.</p>
+            <p>Architectural Line: +234 812 345 6789</p>
+            <p>Email: info@chiclighting.ng</p>
           </div>
 
           <p className="copyright">
-            © 2024 Chic Lighting & Design. All rights reserved.
+            © 2026 Chic Lighting & Design. All rights reserved.
           </p>
         </div>
 
-      </div>
+        </div>
 
       
-    </footer>
+     </footer>
     <div
       className="footer-ticker"
       data-aos="fade-up"
       data-aos-duration="1000"
     >
       <div className="ticker-track">
-        <div className="ticker-item">
+       <div className="ticker-item">
           <FaClock />
-          <span>12:02:55 PM</span>
+          <span>{time}</span>
         </div>
 
         <div className="ticker-item">
           <FaCalendarAlt />
-          <span>June 1, 2026</span>
+          <span>{date}</span>
         </div>
 
         <div className="ticker-item">
           <FaMapMarkerAlt />
-          <span>Your Location: London Gallery</span>
+          <span>Worldwide Shipping Available</span>
         </div>
 
         <div className="ticker-item highlight">
@@ -76,17 +109,17 @@ function FooterComponent() {
         {/* Duplicate for seamless scrolling */}
         <div className="ticker-item">
           <FaClock />
-          <span>12:02:55 PM</span>
+          <span>{time}</span>
         </div>
 
         <div className="ticker-item">
           <FaCalendarAlt />
-          <span>June 1, 2026</span>
+          <span>{date}</span>
         </div>
 
         <div className="ticker-item">
           <FaMapMarkerAlt />
-          <span>Your Location: London Gallery</span>
+          <span>Worldwide Shipping Available</span>
         </div>
 
         <div className="ticker-item highlight">

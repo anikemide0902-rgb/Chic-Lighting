@@ -10,8 +10,8 @@ import GalleryPage from './pages/GalleryPage';
 import ContactPage from './pages/ContactPage';
 import ErrorPage from './pages/ErrorPage';
 import Offers from './pages/Offers'
-import "aos/dist/aos.css";
 import HomePage from './pages/HomePage';
+import ChatBot from "./components/ChatBot";
 
 AOS.init({
   duration: 900,
@@ -93,6 +93,7 @@ function App() {
         <Route path="/offers" element={<Offers />} />
       </Routes>
 
+      <ChatBot />
       <FooterComponent />
     </>
   )

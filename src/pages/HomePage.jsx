@@ -1,4 +1,5 @@
 import React from 'react'
+import { useState } from 'react'
 import './HomePage.css'
 import { Link } from 'react-router-dom';
 import container from '../assets/Container (1).png'
@@ -6,7 +7,8 @@ import product1 from '../assets/product1.png'
 import product2 from '../assets/product2.png'
 import product3 from '../assets/product3.png'
 import hero2 from '../assets/hero2.png'
-
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 import {
   FaRegLightbulb,
   FaFan,
@@ -20,6 +22,16 @@ import { TbLamp } from "react-icons/tb";
 import { MdLightbulbOutline } from "react-icons/md";
 
 function HomePage() {
+
+const showToast = () => {
+  if (!email.trim()) {
+    toast.error("Please enter your email address.");
+    return;
+  }
+
+  toast.success("Thanks for joining! You will receive a 10% discount from your first purchase.");
+  setEmail("");
+};
 
   const products = [
     {
@@ -53,6 +65,8 @@ function HomePage() {
       spec2: "Energy Star",
     },
   ];
+
+  const [email, setEmail] = useState("");
 
   return (
     <div className="home">
@@ -109,7 +123,7 @@ function HomePage() {
 
             <div className="brand-list">
               <span>LUMIERE</span>
-              <span>ArteDesign</span>
+              <span>ARTEDESIGN</span>
               <span>CRYSTALUX</span>
               <span>VOGUE</span>
               <span>HELIO</span>
@@ -272,13 +286,24 @@ function HomePage() {
                 <div className="newsletter">
 
                   <input
-                    type="email"
-                    placeholder="Email address"
+                   type="email"
+                   placeholder="Enter your email address"
+                   value={email}
+                   onChange={(e) => setEmail(e.target.value)}
                   />
 
-                  <button type="submit">
+                  <button type="button"  onClick={showToast}>
                     Join
                   </button>
+
+
+                  <ToastContainer
+                    position="top-right"
+                    autoClose={3000}
+                    hideProgressBar={false}
+                    closeOnClick
+                    pauseOnHover
+                 />
 
                 </div>
 
