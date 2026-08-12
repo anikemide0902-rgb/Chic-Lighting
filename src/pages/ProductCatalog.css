@@ -237,6 +237,12 @@
   cursor: pointer;
   transition: 0.3s;
   font-size: 18px;
+
+  /* Center the cart icon */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
 }
 
 .cardFooter button:hover {
