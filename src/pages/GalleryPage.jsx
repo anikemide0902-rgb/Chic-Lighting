@@ -72,7 +72,7 @@ const GalleryPage = () => {
         <div className="gallery-images">
           <div className="image-large">
             <img
-              src="Large Card.png"
+              src="/Large Card.png"
               alt="Luxury Chandelier"
               className="gallery-image"
             />
@@ -80,7 +80,7 @@ const GalleryPage = () => {
 
           <div className="image-small">
             <img
-              src="public\Small Card .png"
+              src="/public/Small Card .png"
               alt="Modern Chandelier"
               className="gallery-image"
             />
@@ -109,13 +109,13 @@ const GalleryPage = () => {
 
             <div className="img-box landscape">
 
-              <img src="public\cont.png" />
+              <img src="/public/cont.png" />
 
             </div>
 
             <div className="img-box portrait-long">
 
-              <img src="public\chanderlier b.png" alt="Industrial Navy Pendant" />
+              <img src="/public/chanderlier b.png" alt="Industrial Navy Pendant" />
 
             </div>
 
@@ -129,7 +129,7 @@ const GalleryPage = () => {
 
             <div className="img-box full-height">
 
-              <img src="public\sittingroomlight.png" alt="Large Wooden Slat Pendant" />
+              <img src="/public/sittingroomlight.png" alt="Large Wooden Slat Pendant" />
 
             </div>
 
@@ -143,13 +143,13 @@ const GalleryPage = () => {
 
             <div className="img-box portrait-long">
 
-              <img src="public\white chandelier.png" alt="White Ribbed Pendants" />
+              <img src="/public/white chandelier.png" alt="White Ribbed Pendants" />
 
             </div>
 
             <div className="img-box landscape relative">
 
-              <img src="public\Container (19).png" alt="Linear Office Light" />
+              <img src="/public/Container (19).png" alt="Linear Office Light" />
 
               {/* Replication of the Figma UI tag in your screenshot */}
 
@@ -191,7 +191,7 @@ const GalleryPage = () => {
     </div>
 
     <div className="led-image">
-      <img src="/public\coridorr.png" />
+      <img src="/public/coridorr.png" />
     </div>
 
     <div className="led-right">
